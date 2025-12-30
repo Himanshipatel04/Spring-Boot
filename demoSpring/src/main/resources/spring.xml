@@ -1,0 +1,40 @@
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+<!--    <bean id="dev" class="org.example.Dev">-->
+<!--&lt;!&ndash;        <property name="age" value="12" /> //setter injections&ndash;&gt;-->
+<!--&lt;!&ndash;        <constructor-arg value="14" />&ndash;&gt;-->
+<!--&lt;!&ndash;        can use name="age" or index="0"&ndash;&gt;-->
+
+
+<!--&lt;!&ndash;        this is a setter injection&ndash;&gt;-->
+<!--&lt;!&ndash;        <property name="laptop" ref="lap1"/> &ndash;&gt;-->
+
+
+<!--&lt;!&ndash;        this is a constructor injection&ndash;&gt;-->
+<!--&lt;!&ndash;        <constructor-arg name="laptop" ref="lap1"/>&ndash;&gt;-->
+
+<!--        <property name="comp" ref="desk1"/>-->
+<!--    </bean>-->
+
+    <bean id="dev1" class="org.example.Dev" autowire="byName">
+   </bean>
+
+    <bean id="lap" class="org.example.Laptop">
+
+    </bean>
+
+    <bean  id="dev" class="org.example.Dev" autowire="byType">
+
+    </bean>
+    <bean id="lap1" class="org.example.Laptop" primary="true">
+
+    </bean>
+
+    <bean id="comp" class="org.example.Desktop">
+
+    </bean>
+
+</beans>
